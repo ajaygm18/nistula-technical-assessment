@@ -1,0 +1,100 @@
+[
+  {
+    "message_id": "62155e9b-f8ea-4b70-b948-ad8b3df7c240",
+    "query_type": "pre_sales_availability",
+    "drafted_reply": "Hi Rahul,\n\nThank you for your interest in Villa B1! Yes, the villa is available from April 20-24. \n\nFor 2 adults, the rate would be INR 18,000 per night (our base rate covers up to 4 guests). You'll have the entire 3-bedroom villa with private pool to yourselves.\n\nCheck-in is at 2pm and check-out at 11am. Our caretaker is available from 8am-10pm, and we can arrange a chef on call with advance booking if you'd like.\n\nWould you like me to proceed with the booking or do you have any other questions about the property?\n\nBest regards,\nNistula Hospitality Team",
+    "confidence_score": 0.95,
+    "action": "auto_send"
+  },
+  {
+    "message_id": "0d49138b-ca49-49ef-a6ad-df8debfc9b4c",
+    "query_type": "pre_sales_availability",
+    "drafted_reply": "Dear Ananya,\n\nThank you for your interest in Villa B1 in Assagao, North Goa! \n\nVilla B1 is a beautiful 3-bedroom property with a private pool, accommodating up to 6 guests. For 4 guests from June 14-17, the rate would be INR 18,000 per night (base rate for up to 4 guests).\n\nI don't have the June availability information at hand, so our team will confirm availability for your requested dates and get back to you shortly with booking details.\n\nThe villa features check-in at 2pm, check-out at 11am, with a caretaker available 8am-10pm and chef services available upon pre-booking.\n\nWe'll be in touch soon with confirmation!\n\nBest regards,\nNistula Hospitality Team",
+    "confidence_score": 0.91,
+    "action": "auto_send"
+  },
+  {
+    "message_id": "c7aae7ba-e906-4cf6-abaf-5def33298c74",
+    "query_type": "post_sales_checkin",
+    "drafted_reply": "Dear Aditya,\n\nWelcome to Villa B1! We hope you're settling in comfortably.\n\nHere are the details you requested:\n- WiFi password: Nistula@2024\n- Check-out time: 11am\n\nOur caretaker is available from 8am to 10pm if you need any assistance during your stay. We also have a chef available on call if you'd like to arrange meals - just let us know in advance.\n\nPlease don't hesitate to reach out if you have any other questions or need anything to make your stay more comfortable.\n\nEnjoy your time at the villa!\n\nBest regards,\nNistula Hospitality Team",
+    "confidence_score": 0.95,
+    "action": "auto_send"
+  },
+  {
+    "message_id": "b88f6a02-a973-419a-ad17-f7fbbb059aa5",
+    "query_type": "post_sales_checkin",
+    "drafted_reply": "Hi Dev,\n\nThank you for your message! Check-in time is 2pm at Villa B1 in Assagao, North Goa. \n\nOur caretaker will be available to meet you at the property from 2pm onwards. The caretaker is on-site from 8am to 10pm daily to assist with any needs during your stay.\n\nFor the exact meeting location at the villa or any specific arrival instructions, our team will confirm these details with you closer to your arrival date.\n\nLooking forward to welcoming you to Villa B1!\n\nBest regards,\nNistula Hospitality Team",
+    "confidence_score": 0.95,
+    "action": "auto_send"
+  },
+  {
+    "message_id": "c9f74788-2c32-45b3-be9f-d94bb48fc1f5",
+    "query_type": "complaint",
+    "drafted_reply": "Dear Priya,\n\nI sincerely apologize for the inconvenience with the air conditioning at Villa B1. I understand how frustrating this must be, especially during your stay.\n\nI have immediately escalated this issue to our caretaker and maintenance team for urgent resolution. They will prioritize getting the AC working as quickly as possible.\n\nOur team will also be in touch with you shortly to discuss your concerns and ensure we address this matter appropriately.\n\nThank you for bringing this to our attention, and we appreciate your patience as we work to resolve this quickly.\n\nBest regards,\nNistula Hospitality Team",
+    "confidence_score": 0.05,
+    "action": "escalate"
+  },
+  {
+    "message_id": "5fccafed-ecec-45ce-8225-2d14e16b4314",
+    "query_type": "complaint",
+    "drafted_reply": "Dear Rhea,\n\nThank you for bringing this to our attention, and I sincerely apologize for the inconvenience with the hot water issue. I understand how frustrating this must be during your stay.\n\nI have immediately escalated this matter to our caretaker and maintenance team for urgent resolution. They will be in touch with you shortly to address the hot water problem at Villa B1.\n\nOur caretaker is available until 10pm today and will prioritize getting this sorted for you as quickly as possible.\n\nThank you for your patience, and we appreciate you letting us know about this issue.\n\nBest regards,\nNistula Hospitality Team",
+    "confidence_score": 0.25,
+    "action": "escalate"
+  },
+  {
+    "message_id": "913e6377-004a-409d-8fbe-5e46777cac8c",
+    "query_type": "complaint",
+    "drafted_reply": "Hi Samar,\n\nThank you for bringing this to our attention. I sincerely apologize for the inconvenience with the flickering lights and toilet flush issue in your bedroom. These maintenance concerns are certainly not the experience we want for our guests.\n\nI have immediately escalated this matter to our caretaker and maintenance team for urgent resolution. They will prioritize addressing both issues first thing in the morning.\n\nIn the meantime, if you need any immediate assistance or have other concerns, please don't hesitate to reach out.\n\nWe appreciate your patience as we work to resolve this quickly.\n\nBest regards,\nNistula Hospitality Team",
+    "confidence_score": 0.25,
+    "action": "escalate"
+  },
+  {
+    "message_id": "dc679344-3740-4bb2-9f60-aec0c9568d64",
+    "query_type": "general_enquiry",
+    "drafted_reply": "Hi Ishita,\n\nThank you for your interest in Villa B1! \n\nI don't have the specific pet policy and parking details readily available in our system. Our team will confirm both the pet accommodation policy and parking availability at the villa and get back to you shortly.\n\nVilla B1 is a beautiful 3-bedroom property in Assagao with a private pool, accommodating up to 6 guests. We'd be happy to help you plan your stay once we have all the details you need.\n\nBest regards,\nNistula Hospitality Team",
+    "confidence_score": 0.79,
+    "action": "agent_review"
+  },
+  {
+    "message_id": "18c744e2-c5d6-48e4-ae39-c715eec9bcab",
+    "query_type": "general_enquiry",
+    "drafted_reply": "Dear Nikhil,\n\nThank you for your inquiry about Villa B1 in Assagao, North Goa.\n\nYes, the villa features a private pool exclusively for your use during your stay. The property has 3 bedrooms and can accommodate up to 6 guests comfortably.\n\nThe villa is perfect for a private getaway with family or friends. If you have any other questions about the amenities or would like to make a booking, please let us know.\n\nBest regards,\nNistula Hospitality Team",
+    "confidence_score": 0.82,
+    "action": "agent_review"
+  },
+  {
+    "message_id": "cdbaedd3-d522-4a0f-b348-a404e5605dd4",
+    "query_type": "pre_sales_pricing",
+    "drafted_reply": "Hi Meera,\n\nThank you for your interest in Villa B1! For 5 adults staying 3 nights, the pricing would be:\n\n- Base rate: INR 18,000 per night (covers up to 4 guests)\n- Extra guest charge: INR 2,000 per night for the 5th guest\n- Total per night: INR 20,000\n- 3 nights total: INR 60,000\n\nHowever, I'll need to confirm availability for your specific dates in May with our team, as our current availability information only covers April 20-24.\n\nOur villa comfortably accommodates up to 6 guests across 3 bedrooms and features a private pool. The team will get back to you shortly with May availability confirmation.\n\nBest regards,\nNistula Hospitality Team",
+    "confidence_score": 0.89,
+    "action": "auto_send"
+  },
+  {
+    "message_id": "d9317928-591a-4d47-a70d-9df57546bb5a",
+    "query_type": "pre_sales_pricing",
+    "drafted_reply": "Dear Farah,\n\nThank you for your interest in Villa B1! For 6 guests staying 2 nights, the cost would be:\n\n- Base rate (up to 4 guests): INR 18,000 per night\n- Extra guests (2 additional): INR 2,000 per person per night = INR 4,000 per night\n- Total per night: INR 22,000\n- **Total for 2 nights: INR 44,000**\n\nVilla B1 features 3 bedrooms, a private pool, and can comfortably accommodate up to 6 guests. We have a caretaker available 8am-10pm and chef services on request with pre-booking.\n\nPlease let us know your preferred dates so our team can confirm availability and assist with your booking.\n\nBest regards,\nNistula Hospitality Team",
+    "confidence_score": 0.89,
+    "action": "auto_send"
+  },
+  {
+    "message_id": "09665bc2-816e-41d9-9e9d-646a2a06faaf",
+    "query_type": "special_request",
+    "drafted_reply": "Hi Kabir,\n\nThank you for reaching out! We'd be happy to help make your stay special.\n\nRegarding airport transfer and birthday decorations, our team will check what arrangements can be made and confirm the details and pricing with you shortly.\n\nFor early check-in, this depends on availability and our housekeeping schedule. Our standard check-in is at 2pm, but we'll do our best to accommodate your request where possible.\n\nOur operations team will follow up with you directly to coordinate these special arrangements for your booking.\n\nLooking forward to hosting you at Villa B1!\n\nBest regards,\nNistula Hospitality Team",
+    "confidence_score": 0.79,
+    "action": "agent_review"
+  },
+  {
+    "message_id": "9e12b3e8-25eb-4ef5-be38-6a70c10f06bf",
+    "query_type": "special_request",
+    "drafted_reply": "Hi Vikram,\n\nThank you for reaching out about the champagne for your anniversary dinner. I understand this is an important celebration for you both.\n\nI've escalated your request to our caretaker and operations team to ensure we can arrange this for you as soon as possible. They will coordinate the details and confirm the arrangements directly with you.\n\nOur caretaker is available until 10pm today and can assist with the setup. Please let us know if you need anything else for your special evening.\n\nCongratulations on your anniversary!\n\nBest regards,\nNistula Hospitality Team",
+    "confidence_score": 0.79,
+    "action": "agent_review"
+  },
+  {
+    "message_id": "4e5ffd7a-1350-465f-957d-be6f1e35ecaa",
+    "query_type": "special_request",
+    "drafted_reply": "Hi Tara,\n\nThank you for your message! Yes, we do have a chef available on call for Villa B1, and pre-booking is required as you've mentioned.\n\nI've noted your request for chef service for dinner on your second night (booking ref: NIS-2024-0965). Our team will reach out to you shortly with available chef options, menu choices, and pricing details to help arrange this special dinner experience.\n\nIf you have any specific cuisine preferences or dietary requirements, please let us know and we'll share those details with our culinary team.\n\nLooking forward to making your stay memorable!\n\nBest regards,\nNistula Hospitality Team",
+    "confidence_score": 0.79,
+    "action": "agent_review"
+  }
+]

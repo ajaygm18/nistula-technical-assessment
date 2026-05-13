@@ -1,0 +1,8 @@
+{
+  "source": "airbnb",
+  "guest_name": "Meera Iyer",
+  "message": "What is the price for 5 adults for 3 nights in May? Are there extra guest charges?",
+  "timestamp": "2026-05-05T12:15:00Z",
+  "booking_ref": null,
+  "property_id": "villa-b1"
+}

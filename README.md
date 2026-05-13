@@ -39,6 +39,12 @@ cp .env.example .env
 uvicorn app.main:app --reload
 ```
 
+## Run Tests
+
+```bash
+pytest
+```
+
 ## Sample curl
 
 ```bash
@@ -114,6 +120,14 @@ Complaints always escalate regardless of any score so we dont miss any. Complain
 ## Query Classification
 
 Query classification uses Claude with a structured tool schema. The schema restricts `query_type` to the supported enum values, which keeps messy guest language flexible while still giving the backend a validated output. Messages unrelated to Nistula, Villa B1, bookings, stays, hospitality, amenities, or property services are classified as `out_of_scope` and receive a fixed safe reply. If Claude classification fails, the service falls back to `general_enquiry` and continues through the normal safe fallback path instead of crashing.
+
+## Part 2 Database Schema
+
+The database design is in `schema.sql`. It defines a PostgreSQL schema for a unified messaging platform with guests, channel identities, properties, reservations, conversations, messages, AI metadata, and message events. The design keeps one guest profile across all channels, stores every inbound and outbound message in one table, links conversations back to reservations, and records AI confidence, query type, draft status, agent edits, auto-send decisions, and audit events.
+
+## Part 3 Thinking Question
+
+The operational thinking answer is in `thinking.md`. It covers the 3am hot water complaint scenario, including the immediate AI reply, why the wording is careful, what the platform should trigger beyond the message, who gets notified, what gets logged, the 30-minute SLA escalation path, and how repeated Villa B1 hot water complaints should become a maintenance pattern instead of isolated support tickets.
 
 
 ## Design Tradeoffs
